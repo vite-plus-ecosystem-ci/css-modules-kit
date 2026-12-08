@@ -1,5 +1,17 @@
 # @css-modules-kit/content-mapper
 
+## 0.2.0
+
+### Minor Changes
+
+- [#478](https://github.com/mizdra/css-modules-kit/pull/478) [`90dd7ef`](https://github.com/mizdra/css-modules-kit/commit/90dd7ef9fc872311d370abe75c15662f3a76ff49) - feat: support Rename Symbol for tokens
+
+### Patch Changes
+
+- [#481](https://github.com/mizdra/css-modules-kit/pull/481) [`1180f9a`](https://github.com/mizdra/css-modules-kit/commit/1180f9a21892f25ea90e4836290eec9b9b7ccb4e) - fix: stop showing TypeScript hover information on tokens in `*.module.css`
+- Updated dependencies []:
+  - @css-modules-kit/core@1.4.3
+
 ## 0.1.0
 
 ### Minor Changes

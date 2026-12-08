@@ -1,5 +1,13 @@
 # css-modules-kit-vscode
 
+## 1.4.3
+
+### Patch Changes
+
+- [#483](https://github.com/mizdra/css-modules-kit/pull/483) [`d6876cc`](https://github.com/mizdra/css-modules-kit/commit/d6876cc04e9d7ad81049070898aee5d905707682) - fix: stop reporting `command 'typescript.tsserverRequest' not found` errors when TypeScript 7 is enabled in VS Code
+- Updated dependencies []:
+  - @css-modules-kit/ts-plugin@1.4.3
+
 ## 1.4.2
 
 ### Patch Changes

@@ -1,5 +1,13 @@
 # @css-modules-kit/codegen
 
+## 1.4.3
+
+### Patch Changes
+
+- Updated dependencies []:
+  - @css-modules-kit/core@1.4.3
+  - @css-modules-kit/core-strada@1.4.3
+
 ## 1.4.2
 
 ### Patch Changes

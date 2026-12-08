@@ -1,6 +1,6 @@
 {
   "name": "@css-modules-kit/codegen",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "private": false,
   "description": "A tool for generating `*.d.ts` files for `*.module.css`.",
   "keywords": [
