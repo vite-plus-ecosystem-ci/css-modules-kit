@@ -9,11 +9,26 @@ allowBuilds:
   keytar: false
 minimumReleaseAgeExclude:
   - '@mizdra/oxlint-config@0.6.0'
+  - '@voidzero-dev/vite-plus-core@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-darwin-arm64@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-darwin-x64@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-linux-arm64-gnu@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-linux-arm64-musl@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-linux-x64-gnu@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-linux-x64-musl@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-win32-arm64-msvc@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - '@voidzero-dev/vite-plus-win32-x64-msvc@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc'
+  - vite-plus@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.4.0
-  vite-plus: 1.9.0
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  vite-plus: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
   vitest: 5.1.2
   '@vitest/coverage-v8': 5.1.2
 overrides:
   vite@*: 'catalog:'
   vitest@*: 'catalog:'
+peerDependencyRules:
+  allowAny:
+    - vite
+  allowedVersions:
+    vite: '*'
